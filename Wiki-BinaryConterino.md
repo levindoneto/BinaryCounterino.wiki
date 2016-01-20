@@ -1,5 +1,5 @@
 Fluxograma do Código implementado:
-![](http://prntscr.com/9sj0wv)
+![](http://i.imgur.com/9Mbq2eb.png)
 
 Circuito implementado no Proteus:
-![](http://prntscr.com/9sj1l1)
+![](http://i.imgur.com/wsv7BqI.png)
